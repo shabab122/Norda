@@ -305,20 +305,6 @@ norda/
 | Reports and team | Daily and monthly sales reports, customer search, staff accounts with nine permissions, access audit, staff invitations |
 | Operations | eCourier booking, Cloudinary media, SEO metadata and sitemaps, warehouses, encrypted backups, monitoring and alerts |
 
-### Release history
-
-| Version | Highlights |
-| --- | --- |
-| **v2.14.4** | Final local maintenance: safer guest recovery email links and error handling; blocks stale invoice, credit-note and exchange-adjustment printing after access changes; recovery emails tested through real SMTP |
-| **v2.14.3** | Local acceptance tools: localhost connector for reverse pickup and statements, single-recipient SMTP probe, acceptance checklist |
-| **v2.14** | Optional automatic merchant feeds and reverse-pickup booking (explicit opt-in); statement imports never move money |
-| **v2.13** | Settlement and statement import, priced exchanges, reverse pickups and partial receipts, guest cart and checkout, warehouse parcels, back-in-stock alerts |
-| **v2.10** | Sales reports, customer and staff management, device sessions, email preferences, selected-item returns, exchanges and credit notes |
-| **v2.9** | Coupons, wishlist, stock CSV tools, per-SKU low-stock alerts, editable store settings |
-| **Earlier** | Password recovery, email verification, address book, reservation expiry, payment review, whole-order returns and refunds, courier tracking, variants, SEO, Cloudinary, backups, Docker/Caddy deployment, uptime monitoring, MFA and warehouse inventory |
-
-The full history is in [`CHANGELOG.md`](CHANGELOG.md).
-
 ### Returns and exchange flow
 
 A customer picks the purchased lines and quantities to return or exchange within the return window saved on the order. Overlapping whole-order returns are blocked. For an exchange, approval reserves the replacement stock. A higher-price exchange needs a separate verified payment; a lower-price exchange releases a held refund after the items are fully received. Staff arrange the reverse pickup, record the physical receipt and decide per SKU what to restock. Only after that is a refund issued, and a printable credit note is created without changing the original invoice. Pending or unknown refund results block duplicate payment submissions, and confirmed failures can be retried on the same case.
@@ -379,7 +365,7 @@ NORDA_TEST_MONGO_URI='mongodb://127.0.0.1:27018' NORDA_EXPECT_TRANSACTIONS=0 npm
 # replica set: use its URI and NORDA_EXPECT_TRANSACTIONS=1
 ```
 
-Recorded results (25 October 2026, v2.14.4):
+Recorded results:
 
 | Check | Result |
 | --- | --- |
