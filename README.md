@@ -1,20 +1,29 @@
 # Norda
 
+## Project Overview Video
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1TkL3pwOprOHiHLR-cdg9kiDG2NHJ-DGN/view"><strong>▶ Watch the 10-minute Norda project overview</strong></a>
+</p>
+
+The video walks through the project structure and overall workflow. Click the link above to watch it on Google Drive.
+
 An e-commerce platform for Bangladesh (BDT / ৳): a public storefront, guest and customer shopping with cart, checkout and invoices, and separate role-based workspaces for administrators and staff. It covers the full shopping flow: product discovery, payments, order fulfillment, delivery tracking, returns, exchanges, refunds, coupons, inventory and reports. A single Express server hosts both the HTML/CSS/JavaScript frontend and the `/api` backend, with MongoDB as the database and no frontend build step. **The catalog is sample data**: replace products, prices, stock, delivery charges and store text with your own business data before real sales. The local bKash and Card/Bank payment options are **simulations** that never move real money.
 
 ---
 
 ## Table of Contents
 
-1. [Flow Diagram](#flow-diagram)
-2. [How to Run](#how-to-run)
-3. [Project Files](#project-files)
-4. [Technologies Used](#technologies-used)
-5. [Feature Overview and Version History](#feature-overview-and-version-history)
-6. [Configuration Notes](#configuration-notes)
-7. [Testing and Production Readiness](#testing-and-production-readiness)
-8. [Troubleshooting](#troubleshooting)
-9. [References](#references)
+1. [Project Overview Video](#project-overview-video)
+2. [Flow Diagram](#flow-diagram)
+3. [How to Run](#how-to-run)
+4. [Project Files](#project-files)
+5. [Technologies Used](#technologies-used)
+6. [Feature Overview and Version History](#feature-overview-and-version-history)
+7. [Configuration Notes](#configuration-notes)
+8. [Testing and Production Readiness](#testing-and-production-readiness)
+9. [Troubleshooting](#troubleshooting)
+10. [References](#references)
 
 ---
 
